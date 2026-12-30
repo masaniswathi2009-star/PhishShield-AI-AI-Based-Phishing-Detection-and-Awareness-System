@@ -1,0 +1,6 @@
+{
+  "name": "PhishShield AI",
+  "description": "An AI-assisted phishing email analyzer and cybersecurity awareness platform built for a CSE Capstone Mini Project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
